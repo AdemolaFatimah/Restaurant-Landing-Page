@@ -1,0 +1,182 @@
+@import url("https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+main {
+  max-width: 1440px;
+  margin: 0 auto;
+  width: 100%;
+  font-family: "League Spartan", sans-serif;
+}
+.booking-wrapper {
+  height: 600px;
+  background-image: url(./Assets/Booking.png);
+  background-repeat: no-repeat;
+  position: relative;
+}
+#logo {
+  margin-top: 60px;
+  margin-left: 150px;
+}
+.booking-text {
+  font-weight: 300;
+  font-size: 80px;
+  line-height: 80px;
+  letter-spacing: -1px;
+  color: white;
+  padding-left: 150px;
+  padding-top: 150px;
+}
+.booking-text1 {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 30px;
+  letter-spacing: 0px;
+  color: white;
+  padding-top: 20px;
+  padding-right: 750px;
+  padding-left: 150px;
+}
+/* Container */
+.reservation-card {
+  position: absolute;
+  left: 770px;
+  top: 270px;
+  width: 450px;
+  padding: 30px;
+  background: #fff;
+  border: 1px solid #d5d5d5;
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.15);
+  font-family: "League Spartan", sans-serif;
+}
+
+/* Inputs with thin underline */
+.input-line,
+.triple-row input,
+.time-row input,
+.time-row select {
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid #cfcfcf;
+  padding: 12px 0;
+  background: transparent;
+  font-size: 15px;
+  outline: none;
+}
+
+/* Labels */
+.label {
+  font-size: 14px;
+  margin-bottom: 8px;
+  display: inline-block;
+  color: #555;
+}
+
+/* Layout for MM DD YYYY */
+.triple-row {
+  display: flex;
+  gap: 15px;
+}
+
+.triple-row input {
+  flex: 1;
+}
+
+/* Layout for time */
+.time-row {
+  display: flex;
+  gap: 15px;
+}
+
+.time-row input {
+  flex: 1;
+}
+
+.time-row select {
+  flex: 0.8;
+  cursor: pointer;
+  background: transparent;
+  padding-left: 0;
+}
+
+/* People counter */
+.people-row {
+  margin: 25px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 35px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.people-row button {
+  background: none;
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* Submit button */
+.submit-btn {
+  width: 100%;
+  padding: 18px;
+  background: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+  letter-spacing: 1px;
+  font-size: 13px;
+  margin-top: 10px;
+}
+.booking-bg {
+  height: 320px;
+  background-image: url(/Assets/Booking-bg.png);
+  background-repeat: no-repeat;
+}
+.decor-lines {
+  position: relative;
+  right: 570px;
+  top: 60px;
+  width: 85px;
+  height: 3px;
+  background: #9e7f66;
+  box-shadow: 0 8px 0 #9e7f66, 0 16px 0 #9e7f66, 0 24px #9e7f66,
+    0 -8px 0 #9e7f66, 0 -16px 0 #9e7f66;
+}
+/* Footer styling */
+
+.footer-container {
+  height: 240px;
+  position: relative;
+  background-color: #111111;
+  color: white;
+  font-family: League Spartan;
+  display: flex;
+  justify-content: space-between;
+  gap: 300px;
+}
+.footer-container div {
+  display: flex;
+  margin-top: 100px;
+  margin-left: 200px;
+}
+ul {
+  list-style: none;
+}
+.footer-container ul li {
+  margin-left: 200px;
+  line-height: 30px;
+  text-transform: uppercase;
+}
+.footer-wrapper button:active {
+  background-color: white;
+  color: #111111;
+  border: 1px solid #111111;
+}
+@media (max-width:600px){
+  
+}

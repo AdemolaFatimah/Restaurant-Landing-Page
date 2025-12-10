@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="booking.css" />
+    <title>Book A Table</title>
+  </head>
+  <body>
+    <main>
+      <div class="booking-wrapper">
+        <div class="booking-container"> 
+          <img id="logo" src="./Assets/dine.svg" alt="logo" />
+          <p class="booking-text">Reservations</p>
+          <p class="booking-text1">
+            We can’t wait to host you. If you have any special requirements
+            please feel free to call on the phone number below. We’ll be happy
+            to accommodate you.
+          </p>
+        </div>
+        <div class="reservation-card">
+        <form>
+          <input type="text" placeholder="Name" class="input-line" />
+          <input type="email" placeholder="Email" class="input-line" />
+
+          <div class="section">
+            <label class="label">Pick a date</label>
+            <div class="triple-row">
+              <input type="number" placeholder="MM" />
+              <input type="number" placeholder="DD" />
+              <input type="number" placeholder="YYYY" />
+            </div>
+          </div>
+
+          <div class="section">
+            <label class="label">Pick a time</label>
+            <div class="time-row">
+              <input type="number" placeholder="09" />
+              <input type="number" placeholder="00" />
+              <select>
+                <option>AM</option>
+                <option>PM</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="people-row">
+            <button type="button" id="minus">-</button>
+            <span id="count">4 people</span>
+            <button type="button" id="plus">+</button>
+          </div>
+
+          <button class="submit-btn">MAKE RESERVATION</button>
+        </form>
+      </div>
+      </div>
+      <div class="booking-bg">
+          <div class="decor-lines"></div>
+      </div>
+       <footer>
+        <div class="footer-container">
+          <div>
+            <img src="/Assets/dine.svg" alt="logo" height="40px" />
+            <ul>
+              <li>Marthwaite, Sedbergh</li>
+              <li>Cumbria</li>
+              <li>+00 44 123 4567</li>
+            </ul>
+            <ul>
+              <li>OPEN TIMES</li>
+              <li>MON - FRI: 09:00 AM - 10:00 PM</li>
+              <li>SAT - SUN: 09:00 AM - 11:30 PM</li>
+            </ul>
+          </div>
+        </div>
+      </footer>
+    </main>
+    <script src="booking.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,411 @@
+@import url("https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "League Spartan", sans-serif;
+}
+main {
+  max-width: 1440px;
+  margin: 0 auto;
+  width: 100%;
+}
+/* The Header styling */
+.header {
+  height: 750px;
+  background-image: url(./Assets/Header.jpg);
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  background-position: center;
+  position: relative;
+}
+#logo {
+  margin-left: 150px;
+  margin-top: 50px;
+}
+.header-text {
+  color: white;
+  font-family: League Spartan;
+  font-weight: 300;
+  font-size: 75px;
+  line-height: 75px;
+  max-width: 600px;
+  margin-left: 150px;
+  margin-top: 150px;
+}
+.header-text1 {
+  color: white;
+  font-family: League Spartan;
+  font-weight: 400;
+  font-size: 19px;
+  margin-left: 150px;
+  margin-top: 20px;
+  max-width: 450px;
+  line-height: 30px;
+}
+.header button {
+  margin-left: 150px;
+  margin-top: 30px;
+  background-color: transparent;
+  border: 1px solid white;
+  color: white;
+  font-weight: 500;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  width: 230px;
+  height: 60px;
+  font-size: 16px;
+  cursor: pointer;
+  letter-spacing: 3px;
+  transition: 0.3s;
+}
+.header button:active {
+  background-color: white;
+  color: #111111;
+  border: 1px solid #111111;
+}
+#header-image {
+  position: absolute;
+  left: 100px;
+  top: 680px;
+}
+/* Hero section styling */
+.hero-section {
+  height: 230px;
+  background-image: url(./Assets/Rectangle\ Copy\ 2.svg);
+  margin-top: 190px;
+  background-size: 850px 320px;
+  background-repeat: no-repeat;
+  padding-right: 168px;
+  font-family: League Spartan;
+}
+.shape-container {
+  margin-bottom: 30px;
+}
+.hero-section div {
+  margin-left: 790px;
+}
+.hero-section-text {
+  font-weight: 700;
+  font-size: 48px;
+  color: #242b37;
+}
+.hero-section-text1 {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 30px;
+  color: #242b37;
+  padding-top: 10px;
+}
+.hero-section-bottom {
+  height: 270px;
+  margin-top: 550px;
+  position: relative;
+  z-index: 1;
+  padding-left: 160px;
+  padding-right: 830px;
+}
+
+.hero-section-bottom::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: url(./Assets/Rectangle\ Copy\ 2.svg);
+  background-size: 850px 320px;
+  background-repeat: no-repeat;
+  transform: scaleX(-1);
+  z-index: -1;
+}
+.hero-section-bottom-text {
+  font-weight: 700;
+  font-size: 48px;
+  color: #242b37;
+}
+.hero-section-bottom-text1 {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 30px;
+  color: #242b37;
+  padding-top: 10px;
+}
+.decor-lines {
+  position: absolute;
+  right: 110px;
+  top: 2%;
+  width: 85px;
+  height: 3px;
+  background: #9e7f66;
+  box-shadow: 0 8px 0 #9e7f66, 0 16px 0 #9e7f66, 0 24px #9e7f66,
+    0 -8px 0 #9e7f66, 0 -16px 0 #9e7f66;
+}
+#hero-dish {
+  position: absolute;
+  top: -300px;
+  right: 150px;
+}
+/* Content styling */
+.content-1 {
+  background: #111111;
+  height: 800px;
+  color: white;
+  display: flex;
+  justify-content: space-around;
+  gap: 100px;
+  padding: 150px 80px 30px 100px;
+}
+.content-text {
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 48px;
+  margin-top: 25px;
+  max-width: 500px;
+}
+.content-text1 {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 30px;
+  max-width: 450px;
+}
+.menu-section {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  margin-top: 20px;
+}
+.menu {
+  display: flex;
+  gap: 20px;
+}
+.menu-text {
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 24px;
+  padding-top: 15px;
+}
+.menu-text1 {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 26px;
+}
+/* Content styling 2 */
+.content-2 {
+  height: 230px;
+  background-image: url(./Assets/Rectangle\ Copy\ 2.svg);
+  background-size: 1390px 320px;
+  background-repeat: no-repeat;
+  background-position-x: -650px;
+  font-family: League Spartan;
+  position: relative;
+}
+.content-2-item {
+  display: flex;
+  justify-content: space-around;
+  gap: 70px;
+}
+.content-2-item img {
+  height: 600px;
+  margin-top: 120px;
+  margin-left: 100px;
+  width: 570px;
+}
+.content-2-text-container {
+  margin-right: 100px;
+}
+.content-2-text {
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 48px;
+  margin-top: 170px;
+}
+.content-2-text1 {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 30px;
+  margin-right: 80px;
+}
+.content-2 button {
+  margin-top: 30px;
+  background-color: #111111;
+  border: 1px solid #242b37;
+  color: white;
+  font-weight: 500;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  width: 245px;
+  height: 64px;
+  font-size: 16px;
+  cursor: pointer;
+  letter-spacing: 3px;
+}
+.content-2 button:active {
+  background-color: white;
+  color: #111111;
+  border: 1px solid #242b37;
+}
+.content-list {
+  margin-top: 70px;
+  font-weight: 600;
+  font-size: 17px;
+  letter-spacing: 2.5px;
+  line-height: 28px;
+  color: #4c4c4c;
+}
+.content-list1 {
+  font-weight: 600;
+  font-size: 17px;
+  line-height: 28px;
+  letter-spacing: 2.5px;
+  color: #4c4c4c;
+}
+.decor-lines-1 {
+  position: absolute;
+  left: 110px;
+  top: 115px;
+  width: 85px;
+  height: 3px;
+  background: #9e7f66;
+  box-shadow: 0 8px 0 #9e7f66, 0 16px 0 #9e7f66, 0 24px #9e7f66,
+    0 -8px 0 #9e7f66, 0 -16px 0 #9e7f66;
+}
+/* Footer styling */
+.footer-wrapper {
+  position: relative;
+  height: 340px;
+  background-image: url(./Assets/Footer.png);
+  background-size: 1500px 300px;
+  background-repeat: no-repeat;
+  top: 570px;
+  font-family: League Spartan;
+  color: white;
+}
+.footer-wrapper p {
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 48px;
+  padding-top: 120px;
+  margin-left: 125px;
+}
+.footer-wrapper button {
+  background-color: transparent;
+  border: 1px solid white;
+  color: white;
+  font-weight: 500;
+  text-decoration: none;
+  width: 240px;
+  height: 64px;
+  font-size: 16px;
+  cursor: pointer;
+  letter-spacing: 3px;
+  margin-top: 120px;
+  margin-left: 230px;
+  transition: 0.3s;
+}
+.footer-wrapper div {
+  display: flex;
+  justify-content: space-around;
+}
+.footer-container {
+  height: 240px;
+  position: relative;
+  background-color: #111111;
+  top: 520px;
+  color: white;
+  font-family: League Spartan;
+  display: flex;
+  justify-content: space-between;
+  gap: 300px;
+}
+.footer-container div {
+  display: flex;
+  margin-top: 100px;
+  margin-left: 200px;
+}
+ul {
+  list-style: none;
+}
+.footer-container ul li {
+  margin-left: 200px;
+  line-height: 30px;
+  text-transform: uppercase;
+}
+.footer-wrapper button:active {
+  background-color: white;
+  color: #111111;
+  border: 1px solid #111111;
+}
+@media only screen and (max-width: 768px) {
+  .header {
+    height: 750px;
+    background-image: url(./Assets/mobile-header.jpg);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    background-position: center;
+    position: relative;
+  }
+  #logo {
+    margin-left: 145px;
+    margin-top: 230px;
+  }
+  .header-text {
+    font-size: 32px;
+    margin-left: 70px;
+    margin-top: 50px;
+    line-height: 40px;
+    text-align: center;
+    margin-right: 50px;
+  }
+  .header-text1 {
+    font-size: 16px;
+    margin-left: 40px;
+    margin-top: 20px;
+    margin-right: 20px;
+    line-height: 26px;
+    text-align: center;
+  }
+  .header button {
+    margin-left: 80px;
+  }
+  #header-image {
+    position: absolute;
+    left: 15px;
+    top: 680px;
+    height: 400px;
+    width: 350px;
+  }
+  .hero-section {
+    height: 0px;
+    background-image: url(./Assets/Rectangle\ Copy\ 2.svg);
+  }
+  .hero-section div {
+    margin-left: 90px;
+    margin-top: 370px;
+  }
+  .hero-section-text {
+    font-size: 48px;
+  }
+  .hero-section-text1 {
+    font-size: 16px;
+    line-height: 30px;
+    padding-top: 10px;
+  }
+  .hero-section-bottom {
+    height: 270px;
+    margin-top: 850px;
+    position: static;
+    z-index: 1;
+    padding-left: 160px;
+    padding-right: 830px;
+  }
+  #hero-dish {
+    /* display: flex; */
+    top: 1700px;
+    right: 27px;
+    width: 327px;
+    height: 400px;
+  }
+}
